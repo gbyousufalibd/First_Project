@@ -1,0 +1,27 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+#header{
+    width: 100%;
+    height: auto;
+    background-color: brown;
+}
+#menu{
+    float: left;
+    background-color: brown;
+    width: 10%;
+    height: 100vh;
+}
+
+iframe{
+    width: 100%;
+    height: 100vh;
+    
+}
+#frame{
+    float: right;
+    width: 90%;
+    height: 100vh;
+}
