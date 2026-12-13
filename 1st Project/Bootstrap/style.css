@@ -251,3 +251,42 @@
     background: white;
     color: #400016;
 }
+
+/* APPS SECTION  */
+
+.get-apps .view-btn {
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.get-apps .view-btn:hover {
+    color: #f85606 !important;
+
+}
+
+.get-apps .row {
+    min-height: 150px;
+
+}
+
+.get-apps .view-btn {
+    background-color: #0d9b33;
+    padding: 12px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.get-apps i {
+    color: #903609;
+    font-size: 20px;
+}
+
+.container-fluid {
+
+    display: flex;
+    gap: 2;
+    margin-inline-end: 2;
+
+}
