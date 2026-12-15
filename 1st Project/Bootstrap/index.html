@@ -35,14 +35,14 @@
 
                     <span class="separator"></span>
 
-                    <a href="#">Sell on Evaly</a>
+                    <a href="#">Sell on ZAVORA</a>
                     <a href="#">Track order</a>
                     <a href="#">Help center</a>
 
                 </div>
 
                 <!-- Right Menu -->
-                <div class="d-flex align-items-center top-right">
+                <div class="d-flex align-items-center top-right" id="right">
 
                     <a href="#">
                         <i class="bi bi-bell"></i>
@@ -125,32 +125,117 @@
     <!-- Second Navbar -->
     <nav class="navbar navbar-expand-lg navbar-light bg-light">
 
+
         <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button"
                 data-bs-toggle="dropdown" aria-expanded="false">
-                All Categories
+                <strong>All Categories</strong>
             </a>
-            <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
-                <li><a class="dropdown-item" href="#"><b>Baby Kids</b></a>
-                    <ul class="dropdown-submenu">
-                        <li><a class="dropdown-item" href="#">Submenu item 1</a></li>
-                        <li><a class="dropdown-item" href="#">Submenu item 1</a></li>
-                        <li><a class="dropdown-item" href="#">Submenu item 1</a></li>
-                        <li><a class="dropdown-item" href="#">Submenu item 1</a></li>
-                        <li><a class="dropdown-item" href="#">Submenu item 1</a></li>
-                        <li><a class="dropdown-item" href="#">Submenu item 1</a></li>
-                        <li><a class="dropdown-item" href="#">Submenu item 1</a></li>
-                        <li><a class="dropdown-item" href="#">Submenu item 1</a></li>
-                    </ul>
 
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+
+                <!-- Baby Kids -->
+                <li>
+                    <a class="dropdown-item" data-bs-toggle="collapse" href="#babyKids" role="button"
+                        aria-expanded="false">
+                        <b>Baby Kids</b>
+                        <span class="float-end">+</span>
+                    </a>
+
+                    <ul class="collapse list-unstyled ps-3" id="babyKids">
+                        <li><a class="dropdown-item" href="#">Feeding</a></li>
+                        <li><a class="dropdown-item" href="#">Bath & Skin</a></li>
+                        <li><a class="dropdown-item" href="#">Cloths</a></li>
+                        <li><a class="dropdown-item" href="#">Nursing</a></li>
+                        <li><a class="dropdown-item" href="#">Diapers</a></li>
+                        <li><a class="dropdown-item" href="#">Footwears</a></li>
+                        <li><a class="dropdown-item" href="#">Foods</a></li>
+                        <li><a class="dropdown-item" href="#">Health & Safety</a></li>
+                    </ul>
                 </li>
 
-                <li><a class="dropdown-item" href="#"><b>Home Living</b></a></li>
-                <li><a class="dropdown-item" href="#"><b>EMI Store</b></a></li>
-                <li><a class="dropdown-item" href="#"><b>Accessories</b></a></li>
-                <li><a class="dropdown-item" href="#"><b>One Shot Store</b></a></li>
+                <!-- Home Living -->
+                <li>
+                    <a class="dropdown-item" data-bs-toggle="collapse" href="#homeLiving" role="button"
+                        aria-expanded="false">
+                        <b>Home Living</b>
+                        <span class="float-end">+</span>
+                    </a>
+
+                    <ul class="collapse list-unstyled ps-3" id="homeLiving">
+                        <li><a class="dropdown-item" href="#">Products</a></li>
+                        <li><a class="dropdown-item" href="#">Kitchen Cabinet</a></li>
+                        <li><a class="dropdown-item" href="#">Mattress</a></li>
+                        <li><a class="dropdown-item" href="#">Decorative Accents</a></li>
+                        <li><a class="dropdown-item" href="#">Wall Stickers & Decals</a></li>
+                        <li><a class="dropdown-item" href="#">Appliances</a></li>
+                        <li><a class="dropdown-item" href="#">Kitchen</a></li>
+                        <li><a class="dropdown-item" href="#">Aromatherapy Fragrance</a></li>
+                    </ul>
+                </li>
+
+                <!-- EMI Store -->
+                <li>
+                    <a class="dropdown-item" data-bs-toggle="collapse" href="#emiStore" role="button"
+                        aria-expanded="false">
+                        <b>EMI Store</b>
+                        <span class="float-end">+</span>
+                    </a>
+
+                    <ul class="collapse list-unstyled ps-3" id="emiStore">
+                        <li><a class="dropdown-item" href="#">Mutual Trust Bank</a></li>
+                        <li><a class="dropdown-item" href="#">The City Bank</a></li>
+                        <li><a class="dropdown-item" href="#">Standard Chartered Bank</a></li>
+                        <li><a class="dropdown-item" href="#">Eastern Bank</a></li>
+                        <li><a class="dropdown-item" href="#">BRAC Bank</a></li>
+                        <li><a class="dropdown-item" href="#">LankaBangla Finance</a></li>
+                        <li><a class="dropdown-item" href="#">Trust Bank</a></li>
+                    </ul>
+                </li>
+
+                <!-- Accessories -->
+                <li>
+                    <a class="dropdown-item" data-bs-toggle="collapse" href="#accessories" role="button"
+                        aria-expanded="false">
+                        <b>Accessories</b>
+                        <span class="float-end">+</span>
+                    </a>
+
+                    <ul class="collapse list-unstyled ps-3" id="accessories">
+                        <li><a class="dropdown-item" href="#">Headphones</a></li>
+                        <li><a class="dropdown-item" href="#">Earbuds</a></li>
+                        <li><a class="dropdown-item" href="#">Microphones</a></li>
+                        <li><a class="dropdown-item" href="#">Monitors</a></li>
+                        <li><a class="dropdown-item" href="#">Keyboards</a></li>
+                        <li><a class="dropdown-item" href="#">Action Cams</a></li>
+                        <li><a class="dropdown-item" href="#">Drones</a></li>
+                        <li><a class="dropdown-item" href="#">Lenses</a></li>
+                    </ul>
+                </li>
+
+                <!-- One Shot Store -->
+                <li>
+                    <a class="dropdown-item" data-bs-toggle="collapse" href="#oneShot" role="button"
+                        aria-expanded="false">
+                        <b>One Shot Store</b>
+                        <span class="float-end">+</span>
+                    </a>
+
+                    <ul class="collapse list-unstyled ps-3" id="oneShot">
+                        <li><a class="dropdown-item" href="#">Bashundhara Group	</a></li>
+                        <li><a class="dropdown-item" href="#">Anwar Group of Industries</a></li>
+                        <li><a class="dropdown-item" href="#">Gazi Group</a></li>
+                        <li><a class="dropdown-item" href="#">Cooper's</a></li>
+                        <li><a class="dropdown-item" href="#">City Group</a></li>
+                        <li><a class="dropdown-item" href="#">Aarong</a></li>
+                        <li><a class="dropdown-item" href="#">Akij</a></li>
+                        <li><a class="dropdown-item" href="#">Anwar Group of Industries</a></li>
+                    </ul>
+                </li>
+
             </ul>
         </li>
+
 
         <div class="collapse navbar-collapse" id="navbarNavDropdown">
             <ul class="navbar-nav">
@@ -180,11 +265,33 @@
                 <li class="nav-item">
                     <a class="nav-link" href="#"><b>Books</b></a>
                 </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><b>Certified</b></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><b>Pickle</b></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><b>Combos</b></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><b>Medicine</b></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><b>Offer Zone</b></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><b class="">Flash Sale</b></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"><b class="">All Brands</b></a>
+                </li>
 
-                <form class="d-flex">
+
+                <!-- <form class="d-flex">
                     <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
                     <button class="btn btn-outline-success" type="submit">Search</button>
-                </form>
+                </form> -->
         </div>
         </ul>
         </div>
@@ -298,7 +405,7 @@
                         <img src="Images/w-1.webp" class="card-img-top">
                         <div class="card-body text-center">
                             <h5>NOHA ELECTRIC KETTLE (NH-EK 2713B)-2.5 liter</h5>
-                            <p>$100</p>
+                            <p>Price $100</p>
                             <button class="btn btn-primary btn-lift">Buy Now</button>
                             <a href="#" class="btn btn-warning btn-lift">Add Cart</a>
                         </div>
