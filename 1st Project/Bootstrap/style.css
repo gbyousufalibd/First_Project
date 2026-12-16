@@ -500,7 +500,7 @@
 }
 
 /* Parent category */
-.dropdown-menu > li > a {
+.dropdown-menu>li>a {
     padding: 10px 12px;
     cursor: pointer;
 }
@@ -523,3 +523,23 @@
     font-size: 14px;
     padding: 8px 12px;
 }
+
+.contact-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    border-radius: 30px;
+    padding: 12px 25px;
+
+}
+
+/* .contact-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    border-radius: 30px;
+    padding: 12px 25px;
+
+} */
