@@ -19,7 +19,116 @@
 </head>
 
 <body>
+    <!-- Top Header -->
+    <div class="top-header">
+        <div class="container-fluid px-4">
 
+            <div class="d-flex justify-content-between align-items-center">
+
+                <!-- Left Menu -->
+                <div class="d-flex align-items-center top-left">
+
+                    <a href="#">
+                        <i class="bi bi-geo-alt"></i>
+                        Deliver to <strong>Dhaka</strong>
+                        <i class="bi bi-caret-down-fill small"></i>
+                    </a>
+
+                    <span class="separator"></span>
+
+                    <a href="#">Sell on ZAVORA</a>
+                    <a href="#">Track order</a>
+                    <a href="#">Help center</a>
+
+                </div>
+
+                <!-- Right Menu -->
+                <div class="d-flex align-items-center top-right" id="right">
+
+                    <a href="#">
+                        <i class="bi bi-bell"></i>
+                        Notifications
+                    </a>
+
+                    <span class="separator"></span>
+
+                    <a href="#">বাংলা / EN</a>
+
+                    <span class="separator"></span>
+
+                    <a href="#">BDT ৳</a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Navbar Start -->
+    <nav class="navbar bg-white py-2">
+        <div class="container-fluid px-3 px-md-4">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold me-4" href="index.html">
+                ZAVORA
+            </a>
+
+            <!-- Search Section -->
+            <div class="search-area flex-grow-1">
+
+                <form class="search-box d-flex align-items-center">
+
+                    <!-- Category Dropdown -->
+                    <select class="category-select">
+                        <option>All</option>
+                        <option>Electronics</option>
+                        <option>Fashion</option>
+                        <option>Accessories</option>
+                    </select>
+
+                    <!-- Search Input -->
+                    <input type="search" class="form-control search-input" placeholder="Search smartphones...">
+
+                    <!-- Search Button -->
+                    <button class="btn search-btn" type="submit">
+                        <i class="bi bi-search"></i>
+                        Search
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- Right Menu -->
+            <div class="nav-actions d-flex align-items-center">
+
+                <a href="registration_form.html" target="_blank" class="nav-item-custom">
+                    <i class="bi bi-person"></i>
+                    <span>Sign in</span>
+                </a>
+
+                <a href="#" class="nav-item-custom">
+                    <i class="bi bi-heart"></i>
+                    <span>Wishlist</span>
+                </a>
+
+                <a href="#" class="nav-item-custom">
+                    <i class="bi bi-cart3"></i>
+                    <span>Cart</span>
+                </a>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row col-12">
+            <img src="Images/ZAVORA Premium Shopping Login.png" alt="">
+
+        </div>
+    </div>
 
 
     <div class="container my-4" style="margin-top: 56px;">
@@ -53,24 +162,108 @@
         </div>
     </div>
 
+    <div class="container mb-4 py-3" style="background-color: #07387C;">
+        <form class="row g-3 text-white">
+            <div class="col-md-3">
+                <label for="validationServer01" class="form-label">First name</label>
+                <input type="text" class="form-control is-valid" id="validationServer01" value="Mark" required>
+                <div class="valid-feedback">
+                    Looks good!
+                </div>
+            </div>
+            <div class="col-md-3">
+                <label for="validationServer02" class="form-label">Last name</label>
+                <input type="text" class="form-control is-valid" id="validationServer02" value="Otto" required>
+                <div class="valid-feedback">
+                    Looks good!
+                </div>
+            </div>
+            <div class="col-md-3">
+                <label for="validationServer03" class="form-label">Email</label>
+                <div class="input-group has-validation">
+                    <!-- <span class="input-group-text" id="inputGroupPrepend3">@</span> -->
+                    <input type="text" class="form-control is-valid" id="validationServer03"
+                        aria-describedby="inputGroupPrepend3 validationServerUsernameFeedback" required>
+                    <div id="validationServerUsernameFeedback" class="valid-feedback">
+                        Looks good!
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <label for="validationServer04" class="form-label">Username</label>
+                <div class="input-group has-validation">
+                    <!-- <span class="input-group-text" id="inputGroupPrepend3">Abjk@123</span> -->
+                    <input type="text" class="form-control is-valid" id="validationServer04"
+                        aria-describedby="inputGroupPrepend3 validationServerUsernameFeedback" required>
+                    <div id="validationServerUsernameFeedback" class="valid-feedback">
+                        Looks good!
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <label for="validationServer05" class="form-label">Password</label>
+                <div class="input-group has-validation">
+                    <!-- <span class="input-group-text" id="inputGroupPrepend3">@</span> -->
+                    <input type="text" class="form-control is-valid" id="validationServer05"
+                        aria-describedby="inputGroupPrepend3 validationServer05Feedback" required>
+                    <div id="validationServer05Feedback" class="valid-feedback">
+                        Looks good!
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <label for="validationServer06" class="form-label">City</label>
+                <input type="text" class="form-control is-valid" id="validationServer06"
+                    aria-describedby="validationServer06Feedback" required>
+                <div id="validationServer06Feedback" class="valid-feedback">
+                    Looks good!
+                </div>
+            </div>
+            <div class="col-md-3">
+                <label for="validationServer07" class="form-label">State</label>
+                <select class="form-select is-valid" id="validationServer07"
+                    aria-describedby="validationServer07Feedback" required>
+                    <option selected disabled value="">Choose Your State</option>
+                    <option>Dhaka</option>
+                    <option>Rangpur</option>
+                    <option>Rajshahi</option>
+                    <option>Barishal</option>
+                    <option>Chattagram</option>
+                    <option>Sylet</option>
+                    <option>Mymensing</option>
+                    <option>Cumilla</option>
+                </select>
+                <div id="validationServer07Feedback" class="valid-feedback">
+                    Looks good!
+                </div>
+            </div>
+            <div class="col-md-3">
+                <label for="validationServer08" class="form-label">Post Code</label>
+                <input type="text" class="form-control is-valid" id="validationServer08"
+                    aria-describedby="validationServer08Feedback" required>
+                <div id="validationServer08Feedback" class="valid-feedback">
+                    Looks good!
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="form-check">
+                    <input class="form-check-input is-valid" type="checkbox" value="" id="validCheck3"
+                        aria-describedby="invalidCheck3Feedback" required>
+                    <label class="form-check-label" for="validCheck3">
+                        Agree to terms and conditions
+                    </label>
+                    <div id="invalidCheck3Feedback" class="valid-feedback">
+                        You must agree before submitting.
+                    </div>
+                </div>
+            </div>
+            <div class="col-12">
+                <button class="btn btn-primary" type="submit">Sign Up</button>
+            </div>
+        </form>
 
-
-
-    <div class="container">
-        <div class="row">
-            <label for="">Name</label>
-            <input type="text" name="" id=""><br>
-            <label for="">Mobile</label>
-            <input type="number" name="" id=""><br>
-            <label for="">Email</label>
-            <input type="email" name="" id="mailto"><br>
-            <label for="">Password</label>
-            <input type="password" name="" id="password"><br>
-            <input type="submit" value="Sign Up">
-            <input type="reset" value="Login">
-
-        </div>
     </div>
+
 
 
 
@@ -118,43 +311,43 @@
                 <div class="col-lg-2 col-md-3 col-6 mb-4">
                     <h5>Shop</h5>
                     <ul>
-                        <li><a href="/category">All Categories</a></li>
-                        <li><a href="/search?q=flash">Flash Sale</a></li>
-                        <li><a href="/category/smartphones">Smartphones</a></li>
-                        <li><a href="/category/appliances">Appliances</a></li>
-                        <li><a href="/category/health-wellness">Health & Wellness</a></li>
-                        <li><a href="/category/mens-clothing">Men's Clothing</a></li>
+                        <li><a href="index.html" target="_parent">All Categories</a></li>
+                        <li><a href="index.html" target="_parent">Flash Sale</a></li>
+                        <li><a href="index.html" target="_parent">Smartphones</a></li>
+                        <li><a href="index.html" target="_parent">Appliances</a></li>
+                        <li><a href="index.html" target="_parent">Health & Wellness</a></li>
+                        <li><a href="index.html" target="_parent">Men's Clothing</a></li>
                     </ul>
                 </div>
 
                 <div class="col-lg-2 col-md-3 col-6 mb-4">
                     <h5>Customer Service</h5>
                     <ul>
-                        <li><a href="/help">Help Center</a></li>
-                        <li><a href="/track">Order Tracking</a></li>
-                        <li><a href="/legal/refund">Returns & Refunds</a></li>
-                        <li><a href="/legal/shipping">Shipping Info</a></li>
-                        <li><a href="/help">Contact Us</a></li>
+                        <li><a href="help.html" target="_blank">Help Center</a></li>
+                        <li><a href="index.html" target="_parent">Order Tracking</a></li>
+                        <li><a href="index.html" target="_parent">Returns & Refunds</a></li>
+                        <li><a href="index.html" target="_parent">Shipping Info</a></li>
+                        <li><a href="contact.html" target="_blank">Contact Us</a></li>
                     </ul>
                 </div>
 
                 <div class="col-lg-2 col-md-3 col-6 mb-4">
                     <h5>Sell on Zavora</h5>
                     <ul>
-                        <li><a href="/seller/register">Become a Seller</a></li>
-                        <li><a href="/seller">Seller Center</a></li>
-                        <li><a href="/pickup-partner">Become a Pickup Point</a></li>
-                        <li><a href="/blog">Blog</a></li>
+                        <li><a href="registration_form.html" target="_parent">Become a Seller</a></li>
+                        <li><a href="index.html" target="_parent">Seller Center</a></li>
+                        <li><a href="registration_form.html" target="_parent">Become a Pickup Point</a></li>
+                        <li><a href="index.html" target="_parent">Blog</a></li>
                     </ul>
                 </div>
 
                 <div class="col-lg-2 col-md-3 col-6 mb-4">
                     <h5>About</h5>
                     <ul>
-                        <li><a href="/about">About Zavora</a></li>
-                        <li><a href="/legal/terms">Terms of Use</a></li>
-                        <li><a href="/legal/privacy">Privacy Policy</a></li>
-                        <li><a href="/legal/refund">Refund Policy</a></li>
+                        <li><a href="about.html" target="_blank">About Zavora</a></li>
+                        <li><a href="index.html" target="_parent">Terms of Use</a></li>
+                        <li><a href="index.html" target="_parent">Privacy Policy</a></li>
+                        <li><a href="index.html" target="_parent">Refund Policy</a></li>
                     </ul>
                 </div>
 
@@ -192,6 +385,7 @@
 
         </div>
     </footer>
+
 
 
 
